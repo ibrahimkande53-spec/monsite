@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kandé Smart Group - Contact</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-mark">
+                <img src="assets/images/Logo.png" alt="Logo Kandé Smart Group" onerror="this.remove(); this.parentElement.textContent='K';">
+            </span>
+            <span class="logo-text">Kandé Smart Group</span>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="ecommerce.html">E-commerce</a></li>
+                <li><a href="transport.html">Transport & GPS</a></li>
+                <li><a href="gallery.html">Réalisations</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="assets/public/login.php" class="btn btn-outline">Espace client</a>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Contact</h1>
+        </section>
+
+        <section class="section split">
+            <div class="split-content">
+                <p>Contactez-nous dès aujourd'hui :</p>
+                <p><strong>Téléphone :</strong> 611 76 67 88</p>
+                <p><strong>Adresse :</strong> KOUNTIA</p>
+                <p><strong>Email :</strong> contact@kandesmartgroup.com</p>
+            </div>
+            <div class="split-side">
+                <form class="form-card" method="post" action="assets/public/process_contact.php">
+                    <h2>Formulaire de contact</h2>
+                    <label>Nom complet
+                        <input type="text" name="name" required>
+                    </label>
+                    <label>Email
+                        <input type="email" name="email" required>
+                    </label>
+                    <label>Message
+                        <textarea name="message" rows="4" required></textarea>
+                    </label>
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Kandé Smart Group. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/224611766788" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <span class="wa-icon">W</span>
+    </a>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kandé Smart Group - Transport & GPS</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-mark">
+                <img src="assets/images/Logo.png" alt="Logo Kandé Smart Group" onerror="this.remove(); this.parentElement.textContent='K';">
+            </span>
+            <span class="logo-text">Kandé Smart Group</span>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="ecommerce.html">E-commerce</a></li>
+                <li><a href="transport.html" class="active">Transport & GPS</a></li>
+                <li><a href="gallery.html">Réalisations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="assets/public/login.php" class="btn btn-outline">Espace client</a>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Transport & GPS</h1>
+        </section>
+
+        <section class="section">
+            <p>Nous proposons des solutions intelligentes de gestion de flotte :</p>
+            <ul class="checklist">
+                <li>Suivi GPS en temps réel</li>
+                <li>Surveillance des véhicules</li>
+                <li>Gestion de flotte (moto taxi et taxi auto)</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <div class="section-header">
+                <h2>Simulation GPS</h2>
+                <p>Carte de simulation des véhicules (positions fictives pour démonstration).</p>
+            </div>
+            <div id="gps-map" class="gps-map">
+                <!-- Simulation JS -->
+            </div>
+            <p style="margin-top:1rem;color:#b6b6b6;">
+                Pour le contrôle complet des véhicules, connectez-vous à votre
+                <a href="assets/public/login.php" class="btn btn-secondary">tableau de bord</a>.
+            </p>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Kandé Smart Group. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/224611766788" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <span class="wa-icon">W</span>
+    </a>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
